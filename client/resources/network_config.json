@@ -1,0 +1,8 @@
+{
+  "production_http_url": "https://varek-authoritative-server.onrender.com",
+  "production_ws_url": "wss://varek-authoritative-server.onrender.com/ws",
+  "development_http_url": "http://127.0.0.1:8080",
+  "development_ws_url": "ws://127.0.0.1:8080/ws",
+  "connect_timeout_seconds": 12.0,
+  "reconnect_grace_seconds": 120
+}

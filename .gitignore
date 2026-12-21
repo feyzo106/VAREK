@@ -1,0 +1,32 @@
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Godot 4
+client/.godot/
+client/*.translation
+client/export_presets.cfg
+client/builds/
+*.import.tmp
+
+# Node.js / TypeScript server
+server/node_modules/
+server/dist/
+server/coverage/
+*.log
+npm-debug.log*
+
+# Release distribution binaries (upload via GitHub Releases, not raw commits)
+dist/*.exe
+dist/*.pck
+dist/*.dll
+*.zip
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

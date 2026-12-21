@@ -1,0 +1,113 @@
+keys,tr,en
+GAME_TITLE,VAREK,VAREK
+GAME_SLOGAN,"Güç, bağlantıdan doğar.","Power Through Connection."
+MENU_PLAY,Oyna,Play
+MENU_PLAY_FRIENDS,Arkadaşlarla Oyna,Play with Friends
+MENU_RANKED,Dereceli Oyun,Ranked Match
+MENU_VS_AI,Yapay Zekâya Karşı,Versus AI
+MENU_LOCAL,Yerel Oyun,Local Match
+MENU_TUTORIAL,Eğitim,Tutorial
+MENU_RULES,Oyun Kuralları,Rules
+MENU_PUZZLES,Bulmacalar,Puzzles
+MENU_HISTORY,Maç Geçmişi,Match History
+MENU_PROFILE,Profil,Profile
+MENU_LEADERBOARD,Liderlik Tablosu,Leaderboard
+MENU_SETTINGS,Ayarlar,Settings
+MENU_CREDITS,Yapımcılar,Credits
+MENU_QUIT,Çıkış,Quit
+STATUS_OFFLINE,Çevrimdışı (Yerel Mod),Offline (Local Mode)
+STATUS_ONLINE,Çevrimiçi,Online
+PROFILE_GUEST,Misafir Stratejist,Guest Strategist
+NOTIFICATIONS_NONE,Bildirim yok,No notifications
+BTN_BACK,Geri,Back
+BTN_MENU,Menü,Menu
+BTN_CLOSE,Kapat,Close
+BTN_ROTATE_LEFT,Tahtayı Sola Döndür,Rotate Left
+BTN_ROTATE_RIGHT,Tahtayı Sağa Döndür,Rotate Right
+BTN_RESET_VIEW,Görünümü Sıfırla,Reset View
+BTN_TOGGLE_COORDS,Koordinatlar,Coordinates
+BTN_TOGGLE_LINKS,Bağlantı Çizgileri,Connection Lines
+BTN_TOGGLE_PRESSURE,Baskı / Direnç Önizleme,Pressure / Resistance Preview
+BTN_COLORBLIND,Renk Körlüğü Modu,Colorblind Mode
+BTN_LANGUAGE,Dil: TR / EN,Language: TR / EN
+BOARD_STAGE1_TITLE,VAREK — 61 Hücreli Altıgen Tahta,VAREK — 61-Cell Hex Board
+BOARD_HOVER_NONE,İncelemek için bir taş veya hücre seç.,Select a piece or cell to inspect.
+BOARD_CELL_INFO,"Hücre ({q}, {r}, {s}) — Bölge: {zone}","Cell ({q}, {r}, {s}) — Zone: {zone}"
+ZONE_CENTER,Merkez,Center
+ZONE_SEAL,Mühür,Seal
+ZONE_CRIMSON_DEPLOY,Kızıl Başlangıç Bölgesi,Crimson Deploy Zone
+ZONE_JADE_DEPLOY,Yeşim Başlangıç Bölgesi,Jade Deploy Zone
+ZONE_NEUTRAL,Tarafsız Alan,Neutral Zone
+PLAYER_CRIMSON,Kızıl,Crimson
+PLAYER_JADE,Yeşim,Jade
+PIECE_ROOT,Kök,Root
+PIECE_BASTION,Hisar,Bastion
+PIECE_RAIDER,Akın,Raider
+PIECE_BREAKER,Kıran,Breaker
+PIECE_NEXUS,Düğüm,Nexus
+PIECE_SHAPER,Eviren,Shaper
+PIECE_ROOT_DESC,Temel bağlantı taşı. 1 hücre hareket eder. Eviren tarafından dönüştürülebilir.,Core connection piece. Moves 1 cell. Can be transformed by a Shaper.
+PIECE_BASTION_DESC,Savunma taşı. Temel direnci 3. Komşu dost taşlara +1 direnç verir (birikmez).,Defensive anchor. Base resistance 3. Grants +1 resistance to adjacent allies (non-stacking).
+PIECE_RAIDER_DESC,Hızlı manevra taşı. Boş hücrelerden yön değiştirerek 2 hücreye kadar gider.,Agile flanker. Moves up to 2 empty cells and may turn mid-move.
+PIECE_BREAKER_DESC,Kuşatma taşı. 2 baskı uygular ancak tek başına taş ele geçiremez.,Siege piece. Exerts 2 pressure but cannot capture alone.
+PIECE_NEXUS_DESC,Ağ uzmanı. Arası boşsa aynı doğrultuda 2 hücre uzaktaki dost taşla bağ kurar.,Network specialist. Bridges across 1 empty cell in a straight line for network links.
+PIECE_SHAPER_DESC,Dönüşüm uzmanı. Aktif üçgen içindeki dost Kök taşını 2 Öz ile dönüştürür.,Transformation specialist. Transforms an allied Root inside an active triangle for 2 Essence.
+COLORBLIND_STANDARD,Standart,Standard
+COLORBLIND_HIGH_CONTRAST,Yüksek Kontrast,High Contrast
+COLORBLIND_PATTERN,Sembol + Desen,Symbol + Pattern
+CREDITS_BODY,"VAREK — Özgün 2D Soyut Strateji Oyunu\nFelsefe: Güç, bağlantıdan doğar.\nKural Sürümü: 1.0.0\nMotor: Godot 4 (Compatibility Renderer)\nSunucu: Node.js + TypeScript + Fastify + WebSocket + Drizzle ORM","VAREK — Original 2D Abstract Strategy Game\nPhilosophy: Power Through Connection.\nRuleset Version: 1.0.0\nEngine: Godot 4 (Compatibility Renderer)\nServer: Node.js + TypeScript + Fastify + WebSocket + Drizzle ORM"
+RULES_SUMMARY_TITLE,VAREK — Temel Kurallar Özeti (v1.0.0),VAREK — Core Rules Summary (v1.0.0)
+RULES_SUMMARY_BODY,"• 61 hücreli altıgen tahta (yarıçap 4) — şans ve gizli bilgi yok.\n• Her oyuncunun 6 türde toplam 15 taşı vardır (7'si başlangıçta yerleşir, 8'i rezervde).\n• Ele geçirme: En az 2 komşu dost taş ve Toplam Baskı >= Toplam Direnç.\n• Bağlantı Ağı: Başlangıç bölgene bağlı taşlar aktiftir; Mühür ve Eviren için aktif ağ gerekir.\n• Öz Ekonomisi: Başlangıç 3, maks 6, her ele geçirme +1 Öz.\n• Zafer Yolları: Mühür Zaferi (4/6 mühür, 2 rakip turu), Birleşim Zaferi (Merkez + 4/6 dış köşe, 1 rakip turu), Tasfiye Zaferi (rakip <= 4 taş).","• 61-cell hex board (radius 4) — zero luck, zero hidden information.\n• 15 pieces per player across 6 types (7 deployed initially, 8 in reserve).\n• Capture: At least 2 adjacent allies and Total Pressure >= Total Resistance.\n• Connection Network: Pieces linked to your deploy zone are active; required for Seals and Shaper.\n• Essence Economy: Start 3, cap 6, +1 Essence per capture.\n• Victory Paths: Seal Victory (4/6 seals, 2 opponent turns), Convergence Victory (Center + 4/6 outer corners, 1 opponent turn), Elimination Victory (opponent <= 4 total pieces)."
+SETTINGS_TITLE,Ayarlar,Settings
+SETTINGS_LANGUAGE,Oyun Dili,Game Language
+SETTINGS_COLORBLIND,Renk Körlüğü Desteği,Colorblind Accessibility
+SETTINGS_SHOW_COORDS,Hücre Koordinatlarını Göster,Show Cell Coordinates
+SETTINGS_SHOW_LINKS,Bağlantı Çizgilerini Göster,Show Connection Lines
+PHASE_DEPLOYMENT,Başlangıç Yerleştirmesi,Deployment Phase
+PHASE_BATTLE,Mücadele Aşaması,Battle Phase
+PHASE_ENDED,Maç Sona Erdi,Match Ended
+LABEL_TURN,Sıra,Turn
+LABEL_ESSENCE,Öz,Essence
+LABEL_VICTORY_PROGRESS,Zafer İlerlemesi,Victory Progress
+TAG_YOUR_TURN,Sıra Sende,Your Turn
+FEEDBACK_SELECT_PIECE,Bir taş seç.,Select a piece.
+FEEDBACK_SELECT_TARGET,Hareket etmek istediğin yeşil hücreyi seç.,Select a green target cell to move.
+FEEDBACK_SELECT_RESERVE_PIECE,Önce sol paneldeki Rezerv'den bir taş seç.,First select a piece from the Reserve tray on the left.
+FEEDBACK_SELECT_DEPLOY_CELL,Taşı yerleştirmek için kendi başlangıç bölgendeki boş bir hücreye tıkla.,Click an empty cell in your deploy zone to place the piece.
+FEEDBACK_CANNOT_MOVE_THERE,Bu hücreye hareket edemezsin.,You cannot move to that cell.
+FEEDBACK_NOT_YOUR_PIECE,Bu taş sana ait değil.,That piece does not belong to you.
+FEEDBACK_NOT_YOUR_TURN,Şu anda rakibinin sırası.,It is currently your opponent's turn.
+FEEDBACK_NOT_ENOUGH_ESSENCE,Yeterli Öz bulunmuyor.,Not enough Essence.
+FEEDBACK_DEPLOY_FIRST,Önce başlangıç taşlarını yerleştir.,Deploy your 7 starting pieces first.
+FEEDBACK_DEPLOY_ZONE_ONLY,Yalnızca kendi başlangıç bölgendeki boş hücrelere yerleştirebilirsin.,You may only deploy into empty cells of your deploy zone.
+FEEDBACK_CELL_OCCUPIED,Bu hücre dolu.,That cell is already occupied.
+FEEDBACK_MIN_ROOTS_REQUIRED,Başlangıçta en az 2 Kök taşı yerleştirmen gerekiyor.,You must deploy at least 2 Root pieces during deployment.
+FEEDBACK_NO_LEGAL_MOVES,Bu taşın şu an geçerli hamlesi yok.,This piece has no legal moves right now.
+FEEDBACK_CONFIRM_OR_CANCEL,Hamleyi Onayla veya İptal (ESC) et.,Confirm the move or Cancel (ESC).
+FEEDBACK_TRANSFORM_NEEDS_TRIANGLE,Dönüşüm için Kök ile Eviren aynı aktif üçgende olmalıdır.,Transformation requires an allied Root and Shaper in the same active triangle.
+FEEDBACK_PIECE_LIMIT,Bu taş türünün maksimum sahiplik sınırına ulaşıldı.,Maximum ownership limit reached for that piece type.
+FEEDBACK_MATCH_ENDED,Maç sona erdi.,The match has ended.
+FEEDBACK_INVALID_ACTION,Geçersiz eylem.,Invalid action.
+FEEDBACK_WRONG_PHASE,Bu eylem mevcut aşamada yapılamaz.,This action is not allowed in the current phase.
+FEEDBACK_AI_THINKING,Yapay zekâ hamle düşünüyor...,AI is thinking...
+FEEDBACK_WAITING_SERVER,Hamle sunucuya gönderildi...,Move sent to authoritative server...
+FEEDBACK_SERVER_UNREACHABLE,Sunucuya ulaşılamadı.,Could not reach the server.
+FEEDBACK_MOVE_REJECTED,Hamle sunucu tarafından reddedildi.,Move was rejected by the server.
+FEEDBACK_RECONNECTING,Bağlantı yeniden kuruluyor...,Reconnecting...
+FEEDBACK_RECONNECTED,Bağlantı yeniden kuruldu!,Reconnected!
+FEEDBACK_OPP_DISCONNECTED,Rakibin bağlantısı koptu. Yeniden bağlanma bekleniyor,Opponent disconnected. Waiting for reconnect
+FEEDBACK_DRAW_OFFERED,Beraberlik teklifi gönderildi.,Draw offer sent.
+FEEDBACK_TUTORIAL_STEP_DONE,Harika! Adım tamamlandı — sağ üstteki → tuşuyla ilerle.,Great! Step complete — press → at the top to continue.
+FEEDBACK_PUZZLE_SOLVED,Bulmaca çözüldü!,Puzzle solved!
+RESULT_DRAW,Beraberlik!,Draw!
+RESULT_WINNER,{player} Kazandı!,{player} Wins!
+VICTORY_TYPE_SEAL,Mühür Zaferi (4/6 Mühür 2 tur korundu),Seal Victory (4/6 Seals held for 2 turns)
+VICTORY_TYPE_CONVERGENCE,Birleşim Zaferi (Merkez + 4 Dış Köşe),Convergence Victory (Center + 4 Outer Corners)
+VICTORY_TYPE_ELIMINATION,Tasfiye Zaferi (Rakip <= 4 taş),Elimination Victory (Opponent <= 4 pieces)
+VICTORY_TYPE_RESIGN,Rakip teslim oldu,Opponent resigned
+VICTORY_TYPE_TIMEOUT,Rakibin süresi doldu,Opponent ran out of time
+VICTORY_TYPE_DISCONNECT,Rakip 120 sn içinde dönemedi,Opponent failed to reconnect within 120s
+VICTORY_TYPE_THREEFOLD_REPETITION,Üç kez aynı durum tekrarı (Beraberlik),Threefold repetition (Draw)
+VICTORY_TYPE_CONSECUTIVE_PASSES,Ardışık iki pas (Beraberlik),Two consecutive passes (Draw)
+VICTORY_TYPE_NO_PROGRESS_40,40 tur ilerleme olmadı (Beraberlik),40 turns without progress (Draw)
+VICTORY_TYPE_MUTUAL_AGREEMENT,Karşılıklı beraberlik anlaşması,Mutual draw agreement

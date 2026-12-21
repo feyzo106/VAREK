@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="PieceDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/pieces/piece_definition.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+piece_id = "bastion"
+name_key = "PIECE_BASTION"
+description_key = "PIECE_BASTION_DESC"
+symbol = "◈"
+starting_count = 3
+max_owned = 4
+move_range = 1
+can_turn_mid_move = false
+can_jump = false
+pressure = 1
+base_resistance = 3
+is_special = true
+can_be_transformed = false
+adjacent_ally_resistance_bonus = 1
+remote_link_distance = 0
+can_solo_capture = false
+can_transform_allied_root = false
+icon_path = "res://assets/pieces/bastion.svg"

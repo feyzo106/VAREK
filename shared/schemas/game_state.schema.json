@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://varek.game/schemas/game_state.schema.json",
+  "title": "VAREK Authoritative Game State Schema",
+  "type": "object",
+  "required": ["rulesetVersion", "stateVersion", "phase", "activePlayer", "turnNumber", "essence", "pieces"],
+  "properties": {
+    "rulesetVersion": { "type": "string" },
+    "stateVersion": { "type": "integer", "minimum": 0 },
+    "phase": { "type": "string", "enum": ["DEPLOYMENT", "BATTLE", "ENDED"] },
+    "activePlayer": { "type": "string", "enum": ["crimson", "jade"] },
+    "turnNumber": { "type": "integer", "minimum": 0 },
+    "essence": {
+      "type": "object",
+      "required": ["crimson", "jade"],
+      "properties": {
+        "crimson": { "type": "integer", "minimum": 0, "maximum": 6 },
+        "jade": { "type": "integer", "minimum": 0, "maximum": 6 }
+      }
+    },
+    "pieces": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "owner", "type", "zone"],
+        "properties": {
+          "id": { "type": "string" },
+          "owner": { "type": "string", "enum": ["crimson", "jade"] },
+          "type": { "type": "string", "enum": ["root", "bastion", "raider", "breaker", "nexus", "shaper"] },
+          "zone": { "type": "string", "enum": ["board", "reserve", "captive", "destroyed"] },
+          "coord": {
+            "type": ["object", "null"],
+            "properties": {
+              "q": { "type": "integer", "minimum": -4, "maximum": 4 },
+              "r": { "type": "integer", "minimum": -4, "maximum": 4 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

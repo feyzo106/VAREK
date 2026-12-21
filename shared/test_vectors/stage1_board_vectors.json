@@ -1,0 +1,64 @@
+{
+  "ruleset_version": "1.0.0",
+  "suite": "stage1_board_and_geometry",
+  "vectors": [
+    {
+      "id": "board_cell_counts",
+      "description": "Radius-4 hex board must produce exact cell counts per zone.",
+      "expected": {
+        "total_cells": 61,
+        "center_count": 1,
+        "seal_count": 6,
+        "crimson_deploy_count": 11,
+        "jade_deploy_count": 11,
+        "neutral_count": 32,
+        "outer_corner_count": 6
+      }
+    },
+    {
+      "id": "valid_and_invalid_coords",
+      "description": "Axial validity boundary checks for radius 4.",
+      "cases": [
+        { "q": 0, "r": 0, "valid": true, "s": 0 },
+        { "q": 4, "r": -4, "valid": true, "s": 0 },
+        { "q": -4, "r": 4, "valid": true, "s": 0 },
+        { "q": 2, "r": 2, "valid": true, "s": -4 },
+        { "q": 3, "r": 2, "valid": false, "s": -5 },
+        { "q": -5, "r": 0, "valid": false, "s": 5 },
+        { "q": 0, "r": 5, "valid": false, "s": -5 },
+        { "q": -3, "r": -2, "valid": false, "s": 5 }
+      ]
+    },
+    {
+      "id": "neighbor_counts",
+      "description": "Center has 6 neighbors, outer corner has 3 neighbors, edge non-corner has 4 neighbors.",
+      "cases": [
+        { "q": 0, "r": 0, "expected_neighbors": 6 },
+        { "q": 4, "r": 0, "expected_neighbors": 3 },
+        { "q": 4, "r": -4, "expected_neighbors": 3 },
+        { "q": 2, "r": -4, "expected_neighbors": 4 },
+        { "q": -1, "r": 4, "expected_neighbors": 4 }
+      ]
+    },
+    {
+      "id": "hex_distances",
+      "description": "Axial hex distance calculations.",
+      "cases": [
+        { "a": [0, 0], "b": [0, 0], "distance": 0 },
+        { "a": [0, 0], "b": [1, -1], "distance": 1 },
+        { "a": [4, -4], "b": [-4, 4], "distance": 8 },
+        { "a": [0, -4], "b": [0, 4], "distance": 8 },
+        { "a": [-2, 1], "b": [2, -1], "distance": 4 }
+      ]
+    },
+    {
+      "id": "piece_roster_totals",
+      "description": "Each player starts with 15 pieces across 6 types.",
+      "expected": {
+        "piece_types_count": 6,
+        "starting_pieces_per_player": 15,
+        "total_pieces_both_players": 30
+      }
+    }
+  ]
+}

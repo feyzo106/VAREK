@@ -1,0 +1,51 @@
+{
+  "ruleset_version": "1.0.0",
+  "suite": "stage2_3_full_rules_vectors",
+  "cases": [
+    {
+      "id": "two_roots_capture_unprotected_root",
+      "description": "Two adjacent friendly Roots (pressure 2) capture an unprotected enemy Root (resistance 2) and grant +1 Essence.",
+      "expected_captured": ["jade_root_01"],
+      "expected_essence_after": 4
+    },
+    {
+      "id": "two_roots_fail_against_bastion_protected_root",
+      "description": "Bastion grants +1 resistance to adjacent ally (total 3), blocking two Roots (pressure 2).",
+      "expected_captured": [],
+      "expected_essence_after": 3
+    },
+    {
+      "id": "two_bastions_do_not_stack",
+      "description": "Two adjacent Bastions only grant +1 resistance (non-stacking), so Breaker (2) + Root (1) = 3 captures protected Root (2+1=3).",
+      "expected_captured": ["jade_root_01"],
+      "expected_essence_after": 4
+    },
+    {
+      "id": "single_breaker_cannot_solo_capture",
+      "description": "Single Breaker has 2 pressure against 2 resistance, but fails because minimum 2 distinct attackers are required.",
+      "expected_captured": [],
+      "expected_essence_after": 3
+    },
+    {
+      "id": "ring_formation_ignores_resistance",
+      "description": "Six surrounding friendly pieces capture even a Bastion-protected Bastion (resistance 4).",
+      "expected_captured": ["jade_bastion_01"]
+    },
+    {
+      "id": "raider_two_step_turn_and_no_jump",
+      "description": "Raider moves up to 2 empty hexes, can turn mid-move, and cannot jump over occupied cells."
+    },
+    {
+      "id": "nexus_remote_link_and_line_extension",
+      "description": "Nexus bridges across 1 empty cell; 3-in-a-row Line bridges across 1 empty cell at endpoints."
+    },
+    {
+      "id": "shaper_transform_and_limits",
+      "description": "Shaper transforms allied Root inside an active triangle for 2 Essence while respecting max_owned."
+    },
+    {
+      "id": "seal_convergence_elimination_and_draws",
+      "description": "Seal (4/6 held 2 opponent turns), Convergence (Center + 4/6 corners held 1 opponent turn), Elimination (<= 4 pieces), 2 consecutive passes."
+    }
+  ]
+}

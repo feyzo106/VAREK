@@ -1,0 +1,63 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[addons]
+
+curved_lines_2d/nudge=Vector2(10, 10)
+curved_lines_2d/create_empty_path_with_ctrl_click=false
+curved_lines_2d/add_fill_enabled=true
+curved_lines_2d/fill_color=Color(1, 1, 1, 1)
+curved_lines_2d/fill_in_parent_shape_with_brush=false
+
+[application]
+
+config/name="VAREK"
+config/description="Power Through Connection — Two-player abstract strategy board game."
+run/main_scene="res://scenes/main_menu/main_menu.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/icons/varek_icon.svg"
+
+[autoload]
+
+GameConfig="*res://scripts/core/game_config.gd"
+LocalizationManager="*res://scripts/core/localization_manager.gd"
+ThemeManager="*res://scripts/core/theme_manager.gd"
+SettingsManager="*res://scripts/core/settings_manager.gd"
+ProfileManager="*res://scripts/core/profile_manager.gd"
+AudioManager="*res://scripts/core/audio_manager.gd"
+MatchSession="*res://scripts/core/match_session.gd"
+NetworkClient="*res://scripts/networking/network_client.gd"
+SceneRouter="*res://scripts/core/scene_router.gd"
+GdPAIAutoload="*uid://ol4q4tu0vtwo"
+_mcp_game_helper="*res://addons/godot_ai/runtime/game_helper.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=2
+window/size/window_width_override=1920
+window/size/window_height_override=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/GdPlanningAI/plugin.cfg", "res://addons/curved_lines_2d/plugin.cfg", "res://addons/godoban/plugin.cfg", "res://addons/godot_ai/plugin.cfg")
+
+[gui]
+
+theme/custom="res://assets/themes/obsidian_dark.tres"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.0313726, 0.0352941, 0.0431373, 1)

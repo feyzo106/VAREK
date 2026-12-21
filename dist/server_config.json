@@ -1,0 +1,4 @@
+{
+  "server_http_url": "https://varek-authoritative-server.onrender.com",
+  "note": "Canli Render/Railway HTTPS oyun sunucusu adresinizi buraya yazabilirsiniz. VAREK.exe otomatik olarak WSS (/ws) baglantisini kurar. Veritabani sifresi veya gizli anahtar ASLA buraya yazilmaz."
+}

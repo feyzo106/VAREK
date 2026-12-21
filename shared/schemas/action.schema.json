@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://varek.game/schemas/action.schema.json",
+  "title": "VAREK Move Message & Action Schema",
+  "type": "object",
+  "required": ["type", "matchId", "requestId", "expectedVersion", "action"],
+  "properties": {
+    "type": { "const": "MAKE_MOVE" },
+    "matchId": { "type": "string", "minLength": 1 },
+    "requestId": { "type": "string", "minLength": 1 },
+    "expectedVersion": { "type": "integer", "minimum": 0 },
+    "action": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "DEPLOY_INITIAL",
+            "MOVE",
+            "DEPLOY_RESERVE",
+            "RESCUE_CAPTIVE",
+            "DESTROY_CAPTIVE",
+            "TRANSFORM",
+            "PASS",
+            "RESIGN"
+          ]
+        },
+        "pieceId": { "type": "string" },
+        "targetType": {
+          "type": "string",
+          "enum": ["bastion", "raider", "breaker", "nexus"]
+        },
+        "target": {
+          "type": "object",
+          "required": ["q", "r"],
+          "properties": {
+            "q": { "type": "integer", "minimum": -4, "maximum": 4 },
+            "r": { "type": "integer", "minimum": -4, "maximum": 4 }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
